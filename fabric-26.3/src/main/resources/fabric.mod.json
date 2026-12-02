@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "spacetimescovers",
+  "version": "1.0.0",
+  "name": "SpaceTimes Profile Covers",
+  "description": "Client-only profile covers from the SpaceTimes pack.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.spacetimescovers.ProfileCovers"
+    ]
+  },
+  "mixins": [
+    "spacetimescovers.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

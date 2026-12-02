@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.spacetimescovers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ProfileFontMixin",
+    "CoverTextureFilterMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,532 @@
+[
+  {
+    "id": "cover-01",
+    "frames": [
+      "2e861dbee7c18f09407534a7.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-02",
+    "frames": [
+      "bb0a5c70e56c085f11571b31.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-03",
+    "frames": [
+      "ab49a36b5813836d1a219e57.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-04",
+    "frames": [
+      "bd138bde194592b7ff5727ca.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-05",
+    "frames": [
+      "427d9857775f34c2060b2b71.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-06",
+    "frames": [
+      "cc421dc3eaf26675fb94a8cb.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-07",
+    "frames": [
+      "4d2c2b4a55e05f049ed45f64.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-08",
+    "frames": [
+      "fa2c1496b005112be4524ee4.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-09",
+    "frames": [
+      "a6c5fe145709baed36c14456.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-10",
+    "frames": [
+      "ffdbdce6998fff500511ba98.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-11",
+    "frames": [
+      "645bc8d3219f0da80b9d5db5.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-12",
+    "frames": [
+      "dd6ce78b80910d1aa28a7968.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-13",
+    "frames": [
+      "df08b0c790c256330e1339e2.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-14",
+    "frames": [
+      "73ed3c2c20d392d3bf6f6fb0.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-15",
+    "frames": [
+      "1ca907eb8e7343dd67faac55.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-16",
+    "frames": [
+      "546de468bfd081b6d93d2227.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-17",
+    "frames": [
+      "020a6ce3a3d4647c64592b70.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-18",
+    "frames": [
+      "214e293806bd3d4c316b6617.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-19",
+    "frames": [
+      "ecfb7bd9581fd3fdba41ccb7.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-20",
+    "frames": [
+      "d584b6bff02bae20c47f13f1.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-21",
+    "frames": [
+      "eae2f3e28ee068dfc3c60a7b.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-22",
+    "frames": [
+      "f8dbfd6dceba66196c3267dd.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-23",
+    "frames": [
+      "8544679c5945cc06c9138415.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-24",
+    "frames": [
+      "89ed2a16274f9e8cf1623782.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-25",
+    "frames": [
+      "c54e6105d2403481f1cf5649.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-26",
+    "frames": [
+      "4fd30a3383922bae54bfa618.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-27",
+    "frames": [
+      "8a71a109e2ff4c79c602a5a1.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-28",
+    "frames": [
+      "67bf316f8f15db9b319fb6a1.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-29",
+    "frames": [
+      "84cdf248b8853f60fcebcf01.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-30",
+    "frames": [
+      "1cddf2d7560ff59341dffbad.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-31",
+    "frames": [
+      "2973f464201661dafeb771a7.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-32",
+    "frames": [
+      "95a0142881be4731563c8026.png",
+      "b2704bee506fa135572f1230.png",
+      "f4b24a8ae74dcdc99f4dcd8b.png",
+      "27aa14872c40f87f3a37b67d.png",
+      "bfda8477435ef8643f9d2e22.png",
+      "e0e29a3ac074ae07f1f9c9d0.png",
+      "fb4c7d40e64ec21b9015549e.png",
+      "62733ab74a2a5fc536d2ffaf.png",
+      "5c058a8594a19a1a6966373e.png",
+      "6c894d941ba95df6762ecb93.png",
+      "b2fc97ff12c4151f6726211e.png",
+      "82fc250511b34d35dd1c6aa8.png",
+      "aa9bace6ef913ab4ccbdb689.png",
+      "482ccb3bc119e038df8dd4d6.png",
+      "62426cba50ace00f165a8518.png",
+      "d91b0a0e36d22ede9e6c9a49.png",
+      "a0b01e89deb25a7f53d40a66.png"
+    ],
+    "frameMillis": [
+      40,
+      40,
+      50,
+      40,
+      40,
+      40,
+      40,
+      40,
+      50,
+      40,
+      40,
+      40,
+      40,
+      40,
+      50,
+      40,
+      40
+    ]
+  },
+  {
+    "id": "cover-33",
+    "frames": [
+      "d8f442ac5de218e69e232ef7.png",
+      "005369c2dd9525f5581fac0f.png",
+      "3ea9a93da4144c41027debf3.png",
+      "27de2784abae28d3028fe95f.png",
+      "a773f72d734eaf8f92271918.png",
+      "96bf4b24949212487f09375e.png",
+      "4d56a12de304b4a0fb24ee09.png",
+      "1403496c28f02e06de1d839e.png",
+      "e6d11205712b197441d865d0.png",
+      "bc4c85291b482fe82570f1b8.png",
+      "e5da70f0cca7e201db0756ba.png",
+      "e98d33ef182516e130e0b7b9.png",
+      "f47e2b469d3e618b126ad635.png",
+      "0b8bc55a0b8539b7fbc6fec6.png",
+      "e7ce5ed9df19a761507c5fdf.png",
+      "bd17edea1914b3d8f70a73b8.png",
+      "8405a2a0846d647606387efd.png",
+      "c58f4930e6460b441167522d.png",
+      "0947fca6b98f89a28d3258b2.png",
+      "a4608bc7c367ae9b12647521.png",
+      "79e2f8e9227dcd9e7d87dd50.png",
+      "445f58bdfc14ed1022fe8a70.png",
+      "1be63fe329b91ec09a12731d.png",
+      "de361b821666679092420291.png",
+      "15897bdf2c92a026331cf9e2.png",
+      "b5cdc01a2aba983142a4e765.png",
+      "fd92aa0ebc6ae8bb295d8e6c.png",
+      "db059f999c73a82593752664.png",
+      "52b4336cfb4a86aeffe6f3ba.png",
+      "397aae3c4405cecb0bcc0129.png",
+      "583336e9f1d9abf36313b810.png",
+      "33384d252158cd8582948977.png",
+      "2a4023c80c73b27174cde63f.png",
+      "5937ff3fbe114760f3d84f16.png",
+      "be0f221a6c2a5efe890e37ce.png",
+      "28c7f0d6b1b43683f3a8ec38.png",
+      "d1ebbfe05e5dd02e8121e0bf.png",
+      "35d019cfcb17d88c822df767.png",
+      "1d14c32b0aa3f559178de136.png",
+      "fb30e7c7a586cc2120eb1e35.png"
+    ],
+    "frameMillis": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "cover-34",
+    "frames": [
+      "222fc847d0e29cdb58bf8d34.png",
+      "5feb0f4935c17c35ab467ff6.png",
+      "229f1a43b8e59b72c1500741.png",
+      "b60e7e26af791a8852ae2c99.png",
+      "7fd6cc231bdfeeb90ffa937e.png",
+      "eb3f736df0917feaa5dda43c.png",
+      "18d35b8d04a2b3efa481e8cb.png"
+    ],
+    "frameMillis": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "cover-35",
+    "frames": [
+      "e7fc3c7530826bcb1d8cd219.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-36",
+    "frames": [
+      "c542c3af897ddaee0e70ac1e.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-37",
+    "frames": [
+      "f245c9acd6a9c217ca10311d.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-38",
+    "frames": [
+      "23306d1261b6de3edde6fd72.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-39",
+    "frames": [
+      "d8d34e21cb01a1a0d287b0af.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-40",
+    "frames": [
+      "428fb569623bb15265a08548.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-41",
+    "frames": [
+      "691f32e0962bc6e2756a00f0.png",
+      "2f4d726a8f83088d2eae90fb.png",
+      "b6700f43943cc779b3e171cd.png",
+      "22407b0a580734627d6a4e9f.png",
+      "0752c921fd9a62215fb67d5d.png"
+    ],
+    "frameMillis": [
+      250,
+      250,
+      250,
+      250,
+      1000
+    ]
+  },
+  {
+    "id": "cover-42",
+    "frames": [
+      "5e674f7e2cd1bee70434f44f.png",
+      "6e75a62f813b3e7d2e5aad0b.png",
+      "1b39198e510665e5b999e6d0.png"
+    ],
+    "frameMillis": [
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "id": "cover-43",
+    "frames": [
+      "c33c32561e5153815d3839e8.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  },
+  {
+    "id": "cover-44",
+    "frames": [
+      "30f5193dbf128bc7ede14d90.png"
+    ],
+    "frameMillis": [
+      100
+    ]
+  }
+]
