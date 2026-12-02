@@ -21,7 +21,7 @@ $out = New-Item -ItemType Directory -Force 'build/classes'
 $sources = Get-ChildItem src/main/java -Recurse -Filter '*.java'
 & "$jdk/javac.exe" -proc:none -encoding UTF-8 -cp $classpath -d $out.FullName $sources.FullName
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-$jar = 'build/spacetimes-profile-covers-1.0.0+26.3.jar'
+$jar = 'build/spacetimes-profile-covers-1.0.1+26.3.jar'
 & "$jdk/jar.exe" --create --file $jar -C $out.FullName . -C src/main/resources .
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 Get-Item $jar | Select-Object FullName,Length

@@ -34,6 +34,9 @@ public final class Catalog {
     private static final HttpClient HTTP = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(8)).build();
     private static final ExecutorService DOWNLOADS = downloadPool(4);
     private static final ExecutorService PREFETCH = downloadPool(2);
+    private static final ExecutorService DECODERS = downloadPool(2);
+    private static final Map<String, CompletableFuture<NativeImage>> DECODED = new ConcurrentHashMap<>();
+    private static final Map<String, Identifier> LAST_FRAME = new HashMap<>();
     private static final Map<String, CompletableFuture<byte[]>> IMAGES = new ConcurrentHashMap<>();
     private static final Map<String, CompletableFuture<Map<String, FrameData>>> ANIMATIONS = new ConcurrentHashMap<>();
     private static final Map<String, Identifier> TEXTURES = new HashMap<>();
@@ -152,6 +155,7 @@ public final class Catalog {
     }
 
     static void retry() {
+        DECODED.entrySet().removeIf(entry -> entry.getValue().isCompletedExceptionally());
         IMAGES.entrySet().removeIf(entry -> entry.getValue().isCompletedExceptionally());
         ANIMATIONS.entrySet().removeIf(entry -> entry.getValue().isCompletedExceptionally());
         refresh();
@@ -165,9 +169,18 @@ public final class Catalog {
                 Map<String, FrameData> frames = pending.getNow(null);
                 if (frames != null) {
                     String name = cover.frame(millis);
+                    int next = (cover.frames.indexOf(name) + 1) % cover.frames.size();
                     FrameData frame = frames.get(name);
                     Identifier id = texture(name, frame.color, frame.alpha);
-                    if (id != null) return id;
+                    String upcoming = cover.frames.get(next);
+                    FrameData nextFrame = frames.get(upcoming);
+                    if (!TEXTURES.containsKey(upcoming)) decode(upcoming, nextFrame.color, nextFrame.alpha);
+                    if (id != null) {
+                        LAST_FRAME.put(cover.id, id);
+                        return id;
+                    }
+                    Identifier previous = LAST_FRAME.get(cover.id);
+                    if (previous != null) return previous;
                 }
             }
         }
@@ -175,11 +188,23 @@ public final class Catalog {
         return texture(first, pending.isDone() && !pending.isCompletedExceptionally() ? pending.getNow(null) : null, null);
     }
 
+    private static CompletableFuture<NativeImage> decode(String name, byte[] data, byte[] mask) {
+        return DECODED.computeIfAbsent(name, key -> CompletableFuture.supplyAsync(() -> {
+            try {
+                return mask == null ? NativeImage.read(data) : decodeFrame(data, mask);
+            } catch (IOException e) {
+                throw new IllegalStateException("Could not decode cover " + key, e);
+            }
+        }, DECODERS));
+    }
+
     private static Identifier texture(String name, byte[] data, byte[] mask) {
         Identifier existing = TEXTURES.get(name);
         if (existing != null || data == null) return existing;
+        var decoded = decode(name, data, mask);
+        if (!decoded.isDone() || decoded.isCompletedExceptionally()) return null;
         try {
-            NativeImage image = mask == null ? NativeImage.read(data) : decodeFrame(data, mask);
+            NativeImage image = decoded.join();
             if (image.getWidth() != TEXTURE_WIDTH || image.getHeight() != TEXTURE_HEIGHT) {
                 image.close();
                 return null;
@@ -187,8 +212,9 @@ public final class Catalog {
             Identifier id = Identifier.fromNamespaceAndPath("spacetimescovers", "remote/" + name);
             GpuCoverTexture.register(id, image);
             TEXTURES.put(name, id);
+            DECODED.remove(name, decoded);
             return id;
-        } catch (IOException | RuntimeException ignored) {
+        } catch (RuntimeException ignored) {
             return null;
         }
     }
